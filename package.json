@@ -22,8 +22,8 @@
   "author": "SolAlch",
   "license": "MIT",
   "scripts": {
-    "start": "node init && react-scripts start",
-    "build": "node init && react-scripts build"
+    "start": "react-scripts start",
+    "build": "react-scripts build"
   },
   "browserslist": {
     "production": [
