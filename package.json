@@ -4,7 +4,7 @@
   "description": "Mint the first VC NFT, The Sentinel.",
   "private": true,
   "dependencies": {
-    "axios": "^0.26.1",
+    "axios": "^0.36.0",
     "ethers": "^5.6.2",
     "keccak256": "^1.0.6",
     "merkletreejs": "^0.2.31",
@@ -22,8 +22,8 @@
   "author": "SolAlch",
   "license": "MIT",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build"
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build"
   },
   "browserslist": {
     "production": [
